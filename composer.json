@@ -1,6 +1,6 @@
 {
     "name": "netresearch/module-interactive-batch-processing",
-    "version": "1.4.1",
+    "version": "1.5.0",
     "type": "magento2-module",
     "description": "Optional component extending the bulk shipment mass action by an additional step that allows to select shipping product and packaging per order.",
     "license": "OSL-3.0",
